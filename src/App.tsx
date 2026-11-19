@@ -218,7 +218,7 @@ export default function App() {
               </div>
               <div className="output">
                 <small>Extra omzet per maand</small>
-                <div className="big">{formatEuro(extra)}</div>
+                <div className="big" aria-live="polite">{formatEuro(extra)}</div>
                 <small>
                   Bij +{LIFT} procentpunt conversie door strakkere opvolging van elke aanvraag.
                 </small>
